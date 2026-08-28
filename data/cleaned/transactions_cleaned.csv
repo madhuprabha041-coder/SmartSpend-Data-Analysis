@@ -1,0 +1,501 @@
+transaction_id,date,category,amount,payment_mode,merchant,transaction_type
+T0022,2026-01-01,Food,2790,UPI,Local Restaurant,Expense
+T0118,2026-01-01,Healthcare,3586,UPI,Local Pharmacy,Expense
+T0078,2026-01-01,Food,4829,Cash,Zomato,Expense
+T0168,2026-01-01,Entertainment,4754,Card,Netflix,Expense
+T0345,2026-01-01,Entertainment,2944,Cash,BookMyShow,Expense
+T0373,2026-01-02,Transport,1781,UPI,Ola,Expense
+T0266,2026-01-03,Income,27320,Bank,Company Salary,Income
+T0481,2026-01-03,Bills,2197,UPI,Airtel,Expense
+T0485,2026-01-04,Bills,1725,Card,Airtel,Expense
+T0471,2026-01-04,Food,2730,UPI,Local Restaurant,Expense
+T0298,2026-01-06,Bills,4279,Cash,Jio,Expense
+T0424,2026-01-07,Education,867,Cash,Coursera,Expense
+T0493,2026-01-07,Bills,4100,Card,Airtel,Expense
+T0292,2026-01-07,Entertainment,2607,UPI,Netflix,Expense
+T0435,2026-01-08,Shopping,2949,Cash,Myntra,Expense
+T0215,2026-01-08,Shopping,3775,Card,Myntra,Expense
+T0437,2026-01-08,Entertainment,2248,UPI,Netflix,Expense
+T0009,2026-01-09,Income,18433,Card,Company Salary,Income
+T0365,2026-01-09,Transport,3089,Cash,Ola,Expense
+T0185,2026-01-10,Entertainment,1957,UPI,BookMyShow,Expense
+T0211,2026-01-10,Bills,4995,Card,Jio,Expense
+T0448,2026-01-10,Entertainment,622,Cash,BookMyShow,Expense
+T0258,2026-01-10,Entertainment,2524,Card,Spotify,Expense
+T0246,2026-01-10,Income,37935,Bank,Freelance,Income
+T0418,2026-01-10,Bills,2053,UPI,Jio,Expense
+T0339,2026-01-10,Education,3566,Cash,Book Store,Expense
+T0234,2026-01-11,Transport,248,Bank,Uber,Expense
+T0195,2026-01-11,Income,13368,Cash,Freelance,Income
+T0322,2026-01-12,Healthcare,2234,UPI,Local Pharmacy,Expense
+T0289,2026-01-12,Transport,1140,Card,APSRTC,Expense
+T0097,2026-01-12,Education,4232,UPI,Coursera,Expense
+T0452,2026-01-12,Transport,138,UPI,Ola,Expense
+T0464,2026-01-13,Transport,2259,UPI,Uber,Expense
+T0279,2026-01-13,Entertainment,1804,Cash,Netflix,Expense
+T0295,2026-01-15,Food,138,Cash,Local Restaurant,Expense
+T0087,2026-01-16,Food,4711,Bank,Swiggy,Expense
+T0119,2026-01-16,Shopping,1453,Bank,Myntra,Expense
+T0250,2026-01-17,Shopping,714,Card,Flipkart,Expense
+T0285,2026-01-17,Healthcare,1236,Bank,Local Pharmacy,Expense
+T0110,2026-01-19,Bills,3586,UPI,Airtel,Expense
+T0308,2026-01-21,Bills,4267,Card,Electricity Board,Expense
+T0369,2026-01-21,Entertainment,1104,Cash,Spotify,Expense
+T0052,2026-01-21,Food,4593,Bank,Swiggy,Expense
+T0001,2026-01-21,Bills,3872,Cash,Jio,Expense
+T0146,2026-01-22,Entertainment,4000,UPI,BookMyShow,Expense
+T0296,2026-01-22,Shopping,3255,Cash,Flipkart,Expense
+T0450,2026-01-22,Entertainment,3797,Bank,BookMyShow,Expense
+T0459,2026-01-23,Education,2166,UPI,Coursera,Expense
+T0128,2026-01-23,Healthcare,1560,UPI,Local Pharmacy,Expense
+T0085,2026-01-23,Healthcare,4552,Card,MedPlus,Expense
+T0360,2026-01-23,Transport,1100,Cash,Ola,Expense
+T0486,2026-01-24,Transport,4836,UPI,APSRTC,Expense
+T0300,2026-01-25,Bills,1955,Bank,Jio,Expense
+T0273,2026-01-25,Food,4235,UPI,Local Restaurant,Expense
+T0411,2026-01-25,Transport,2085,UPI,Ola,Expense
+T0430,2026-01-26,Entertainment,4824,Card,Spotify,Expense
+T0023,2026-01-27,Education,970,UPI,Coursera,Expense
+T0189,2026-01-27,Entertainment,1934,UPI,BookMyShow,Expense
+T0392,2026-01-27,Transport,2575,Bank,Uber,Expense
+T0337,2026-01-28,Shopping,2140,Card,Amazon,Expense
+T0151,2026-01-28,Healthcare,4669,Cash,MedPlus,Expense
+T0219,2026-01-29,Income,23859,Bank,Company Salary,Income
+T0108,2026-01-29,Transport,1640,UPI,Ola,Expense
+T0138,2026-01-30,Healthcare,1458,Cash,Apollo,Expense
+T0398,2026-01-30,Income,44447,UPI,Scholarship,Income
+T0395,2026-01-30,Shopping,1594,Bank,Flipkart,Expense
+T0212,2026-02-01,Transport,154,Card,Uber,Expense
+T0207,2026-02-01,Shopping,3489,Card,Myntra,Expense
+T0131,2026-02-01,Food,4683,Card,Swiggy,Expense
+T0070,2026-02-01,Income,23121,Cash,Freelance,Income
+T0389,2026-02-01,Transport,2701,Cash,Ola,Expense
+T0324,2026-02-01,Education,4890,Cash,Udemy,Expense
+T0499,2026-02-02,Education,697,UPI,Coursera,Expense
+T0124,2026-02-02,Transport,1115,Card,Ola,Expense
+T0278,2026-02-02,Transport,2096,Card,APSRTC,Expense
+T0158,2026-02-03,Transport,4306,Cash,APSRTC,Expense
+T0371,2026-02-03,Bills,4982,Card,Airtel,Expense
+T0175,2026-02-04,Shopping,2735,UPI,Amazon,Expense
+T0483,2026-02-04,Bills,1549,Card,Jio,Expense
+T0096,2026-02-05,Shopping,1222,Card,Amazon,Expense
+T0193,2026-02-06,Entertainment,3035,Bank,Netflix,Expense
+T0325,2026-02-06,Healthcare,761,Bank,MedPlus,Expense
+T0275,2026-02-06,Transport,4649,Bank,Ola,Expense
+T0262,2026-02-06,Food,2141,UPI,Local Restaurant,Expense
+T0251,2026-02-06,Shopping,230,Cash,Amazon,Expense
+T0367,2026-02-06,Entertainment,4499,Cash,Netflix,Expense
+T0190,2026-02-07,Healthcare,3019,Card,MedPlus,Expense
+T0039,2026-02-07,Shopping,4596,Bank,Myntra,Expense
+T0136,2026-02-07,Shopping,4959,Card,Myntra,Expense
+T0235,2026-02-08,Entertainment,286,Bank,Netflix,Expense
+T0348,2026-02-08,Transport,1308,Cash,Uber,Expense
+T0284,2026-02-08,Bills,1647,Card,Electricity Board,Expense
+T0252,2026-02-08,Education,4559,Cash,Book Store,Expense
+T0332,2026-02-09,Entertainment,629,UPI,Spotify,Expense
+T0019,2026-02-10,Shopping,3661,Bank,Amazon,Expense
+T0318,2026-02-10,Education,1539,Card,Book Store,Expense
+T0407,2026-02-11,Transport,660,Card,APSRTC,Expense
+T0044,2026-02-11,Food,4161,Cash,Local Restaurant,Expense
+T0347,2026-02-12,Entertainment,2389,Card,Netflix,Expense
+T0090,2026-02-12,Shopping,4013,Bank,Myntra,Expense
+T0156,2026-02-13,Education,225,UPI,Coursera,Expense
+T0393,2026-02-13,Healthcare,166,UPI,MedPlus,Expense
+T0016,2026-02-14,Food,2162,UPI,Swiggy,Expense
+T0463,2026-02-15,Transport,4067,Cash,Uber,Expense
+T0232,2026-02-15,Bills,2781,Bank,Airtel,Expense
+T0304,2026-02-15,Income,25251,Cash,Freelance,Income
+T0060,2026-02-15,Income,41216,UPI,Company Salary,Income
+T0354,2026-02-16,Food,3819,Bank,Zomato,Expense
+T0396,2026-02-16,Income,20526,UPI,Freelance,Income
+T0148,2026-02-16,Healthcare,2396,UPI,MedPlus,Expense
+T0477,2026-02-16,Education,2910,Cash,Udemy,Expense
+T0149,2026-02-17,Healthcare,2978,UPI,Local Pharmacy,Expense
+T0433,2026-02-17,Food,671,UPI,Swiggy,Expense
+T0020,2026-02-17,Entertainment,3204,Cash,BookMyShow,Expense
+T0047,2026-02-17,Food,1782,Bank,Local Restaurant,Expense
+T0444,2026-02-18,Education,1062,Bank,Coursera,Expense
+T0363,2026-02-18,Bills,1540,Bank,Electricity Board,Expense
+T0484,2026-02-18,Bills,2103,UPI,Electricity Board,Expense
+T0370,2026-02-20,Education,814,Cash,Udemy,Expense
+T0055,2026-02-20,Healthcare,3536,Card,MedPlus,Expense
+T0233,2026-02-20,Healthcare,3876,UPI,Local Pharmacy,Expense
+T0214,2026-02-23,Education,427,UPI,Udemy,Expense
+T0312,2026-02-23,Food,691,Card,Zomato,Expense
+T0051,2026-02-23,Income,21969,Cash,Freelance,Income
+T0012,2026-02-23,Transport,3561,Card,Ola,Expense
+T0397,2026-02-24,Transport,732,Bank,Ola,Expense
+T0419,2026-02-25,Income,36526,Cash,Scholarship,Income
+T0134,2026-02-26,Healthcare,4958,UPI,MedPlus,Expense
+T0242,2026-02-26,Food,429,Cash,Swiggy,Expense
+T0115,2026-02-27,Food,233,Bank,Zomato,Expense
+T0281,2026-02-27,Education,656,UPI,Udemy,Expense
+T0465,2026-02-27,Healthcare,2749,Card,MedPlus,Expense
+T0076,2026-02-27,Food,3775,Cash,Local Restaurant,Expense
+T0245,2026-02-28,Transport,3826,Card,Uber,Expense
+T0005,2026-02-28,Entertainment,574,Cash,Netflix,Expense
+T0160,2026-02-28,Transport,2075,UPI,APSRTC,Expense
+T0223,2026-02-28,Transport,2779,Card,Ola,Expense
+T0335,2026-03-01,Bills,2465,UPI,Electricity Board,Expense
+T0301,2026-03-01,Education,1707,Card,Book Store,Expense
+T0473,2026-03-01,Healthcare,3359,Cash,MedPlus,Expense
+T0073,2026-03-01,Shopping,3224,Bank,Amazon,Expense
+T0057,2026-03-02,Food,3167,Bank,Swiggy,Expense
+T0239,2026-03-02,Food,1340,Cash,Swiggy,Expense
+T0257,2026-03-03,Income,39629,UPI,Company Salary,Income
+T0162,2026-03-03,Education,3617,Card,Coursera,Expense
+T0319,2026-03-03,Transport,1207,Cash,Ola,Expense
+T0032,2026-03-03,Healthcare,4844,UPI,Local Pharmacy,Expense
+T0205,2026-03-04,Food,441,UPI,Zomato,Expense
+T0071,2026-03-04,Shopping,3869,Card,Amazon,Expense
+T0203,2026-03-04,Healthcare,4480,Cash,Apollo,Expense
+T0287,2026-03-04,Transport,1347,Bank,Uber,Expense
+T0210,2026-03-04,Transport,1046,Bank,Ola,Expense
+T0341,2026-03-05,Entertainment,2460,Card,Spotify,Expense
+T0007,2026-03-05,Entertainment,1367,UPI,Spotify,Expense
+T0386,2026-03-05,Healthcare,869,Cash,Apollo,Expense
+T0427,2026-03-06,Bills,1000,UPI,Airtel,Expense
+T0330,2026-03-07,Food,3911,Cash,Zomato,Expense
+T0063,2026-03-08,Transport,669,Bank,APSRTC,Expense
+T0213,2026-03-08,Food,2906,Bank,Swiggy,Expense
+T0062,2026-03-08,Education,3427,Bank,Udemy,Expense
+T0380,2026-03-09,Food,1416,Card,Zomato,Expense
+T0167,2026-03-09,Shopping,1241,Cash,Amazon,Expense
+T0382,2026-03-10,Transport,1562,Cash,Uber,Expense
+T0286,2026-03-11,Entertainment,4870,Cash,Netflix,Expense
+T0491,2026-03-11,Education,304,Bank,Coursera,Expense
+T0461,2026-03-13,Transport,3827,UPI,Ola,Expense
+T0179,2026-03-13,Food,2443,Cash,Zomato,Expense
+T0274,2026-03-13,Transport,4233,Cash,APSRTC,Expense
+T0008,2026-03-14,Income,40740,Cash,Scholarship,Income
+T0357,2026-03-14,Transport,674,UPI,Ola,Expense
+T0270,2026-03-14,Bills,3260,Bank,Jio,Expense
+T0420,2026-03-14,Shopping,4344,Bank,Amazon,Expense
+T0094,2026-03-16,Entertainment,1616,UPI,BookMyShow,Expense
+T0227,2026-03-16,Transport,904,Card,APSRTC,Expense
+T0200,2026-03-16,Entertainment,1725,Card,Netflix,Expense
+T0105,2026-03-16,Income,48102,Card,Scholarship,Income
+T0029,2026-03-16,Entertainment,2081,Bank,BookMyShow,Expense
+T0404,2026-03-16,Food,2596,Cash,Swiggy,Expense
+T0358,2026-03-18,Bills,3928,Cash,Electricity Board,Expense
+T0385,2026-03-19,Shopping,1068,UPI,Flipkart,Expense
+T0415,2026-03-19,Bills,642,Bank,Electricity Board,Expense
+T0166,2026-03-20,Healthcare,4389,Cash,MedPlus,Expense
+T0165,2026-03-20,Entertainment,103,Card,Spotify,Expense
+T0293,2026-03-20,Income,41598,Bank,Freelance,Income
+T0302,2026-03-20,Bills,619,Cash,Electricity Board,Expense
+T0412,2026-03-21,Entertainment,1233,Card,Spotify,Expense
+T0350,2026-03-21,Healthcare,4503,Card,Apollo,Expense
+T0482,2026-03-22,Healthcare,2857,Cash,MedPlus,Expense
+T0092,2026-03-22,Income,37350,Card,Scholarship,Income
+T0237,2026-03-22,Transport,1862,Card,APSRTC,Expense
+T0428,2026-03-23,Income,26052,UPI,Freelance,Income
+T0283,2026-03-23,Healthcare,4098,Bank,Local Pharmacy,Expense
+T0492,2026-03-23,Entertainment,2743,Card,Spotify,Expense
+T0243,2026-03-24,Entertainment,3763,Bank,BookMyShow,Expense
+T0376,2026-03-25,Bills,135,Bank,Airtel,Expense
+T0049,2026-03-25,Entertainment,4299,Card,BookMyShow,Expense
+T0140,2026-03-25,Transport,3679,Bank,Uber,Expense
+T0135,2026-03-26,Education,3378,Card,Book Store,Expense
+T0084,2026-03-26,Transport,2579,Cash,Ola,Expense
+T0489,2026-03-27,Healthcare,2561,Bank,MedPlus,Expense
+T0125,2026-03-27,Education,4258,Cash,Udemy,Expense
+T0425,2026-03-27,Healthcare,1864,UPI,Local Pharmacy,Expense
+T0222,2026-03-27,Transport,3677,Bank,Uber,Expense
+T0352,2026-03-27,Healthcare,1618,Cash,Apollo,Expense
+T0406,2026-03-27,Healthcare,2290,Bank,Local Pharmacy,Expense
+T0027,2026-03-27,Education,3414,Bank,Book Store,Expense
+T0229,2026-03-28,Food,4783,UPI,Zomato,Expense
+T0368,2026-03-28,Education,1043,Card,Book Store,Expense
+T0311,2026-03-29,Income,13762,UPI,Freelance,Income
+T0003,2026-03-29,Healthcare,869,Bank,Apollo,Expense
+T0307,2026-03-29,Bills,2533,Bank,Electricity Board,Expense
+T0436,2026-03-29,Food,4026,UPI,Local Restaurant,Expense
+T0497,2026-03-30,Food,470,UPI,Local Restaurant,Expense
+T0381,2026-03-30,Entertainment,3373,Card,Spotify,Expense
+T0079,2026-03-30,Healthcare,659,Bank,MedPlus,Expense
+T0111,2026-03-31,Education,813,Cash,Book Store,Expense
+T0147,2026-03-31,Bills,623,Card,Electricity Board,Expense
+T0356,2026-03-31,Bills,2508,Card,Electricity Board,Expense
+T0201,2026-04-01,Transport,517,UPI,APSRTC,Expense
+T0455,2026-04-02,Shopping,2681,UPI,Amazon,Expense
+T0120,2026-04-02,Entertainment,1245,Bank,Netflix,Expense
+T0297,2026-04-02,Food,3611,UPI,Zomato,Expense
+T0041,2026-04-03,Shopping,2611,Cash,Flipkart,Expense
+T0340,2026-04-04,Transport,2991,UPI,Uber,Expense
+T0309,2026-04-05,Transport,3666,Card,Ola,Expense
+T0144,2026-04-06,Entertainment,3366,Cash,Netflix,Expense
+T0421,2026-04-07,Shopping,499,Bank,Myntra,Expense
+T0056,2026-04-07,Shopping,4993,Bank,Flipkart,Expense
+T0102,2026-04-09,Education,3240,Bank,Udemy,Expense
+T0059,2026-04-09,Healthcare,2665,Bank,Apollo,Expense
+T0050,2026-04-09,Income,48360,UPI,Freelance,Income
+T0364,2026-04-09,Entertainment,3438,Bank,BookMyShow,Expense
+T0323,2026-04-10,Shopping,3738,UPI,Flipkart,Expense
+T0475,2026-04-10,Transport,3074,Bank,Ola,Expense
+T0002,2026-04-10,Education,3544,Bank,Book Store,Expense
+T0333,2026-04-10,Shopping,3691,Bank,Flipkart,Expense
+T0172,2026-04-11,Transport,1442,UPI,Uber,Expense
+T0159,2026-04-11,Food,2572,Card,Local Restaurant,Expense
+T0241,2026-04-11,Healthcare,2422,Bank,MedPlus,Expense
+T0121,2026-04-11,Transport,639,UPI,Ola,Expense
+T0310,2026-04-12,Bills,2143,UPI,Electricity Board,Expense
+T0315,2026-04-13,Income,25525,Card,Freelance,Income
+T0469,2026-04-13,Transport,2123,UPI,Uber,Expense
+T0225,2026-04-13,Transport,1404,UPI,Uber,Expense
+T0021,2026-04-14,Bills,2831,Card,Jio,Expense
+T0443,2026-04-14,Food,3819,UPI,Local Restaurant,Expense
+T0403,2026-04-15,Transport,1701,UPI,Uber,Expense
+T0098,2026-04-15,Education,3014,Card,Udemy,Expense
+T0176,2026-04-15,Healthcare,3950,UPI,Apollo,Expense
+T0126,2026-04-15,Bills,1733,Cash,Electricity Board,Expense
+T0462,2026-04-16,Shopping,1955,Card,Amazon,Expense
+T0316,2026-04-16,Transport,3141,Cash,APSRTC,Expense
+T0153,2026-04-17,Shopping,1018,Cash,Myntra,Expense
+T0191,2026-04-17,Education,2449,Bank,Coursera,Expense
+T0240,2026-04-18,Food,4326,Bank,Local Restaurant,Expense
+T0438,2026-04-19,Income,46224,Cash,Scholarship,Income
+T0265,2026-04-20,Shopping,984,Card,Amazon,Expense
+T0196,2026-04-20,Bills,3517,Bank,Electricity Board,Expense
+T0192,2026-04-21,Healthcare,1084,Bank,MedPlus,Expense
+T0142,2026-04-21,Shopping,2006,UPI,Myntra,Expense
+T0015,2026-04-21,Healthcare,437,UPI,Apollo,Expense
+T0442,2026-04-21,Healthcare,1673,Bank,MedPlus,Expense
+T0045,2026-04-23,Transport,3743,Card,Uber,Expense
+T0432,2026-04-23,Bills,2544,UPI,Airtel,Expense
+T0035,2026-04-23,Education,1736,Bank,Coursera,Expense
+T0451,2026-04-23,Bills,785,Bank,Jio,Expense
+T0476,2026-04-23,Bills,4378,Cash,Airtel,Expense
+T0276,2026-04-24,Entertainment,4788,Bank,Netflix,Expense
+T0154,2026-04-25,Income,33333,Cash,Freelance,Income
+T0069,2026-04-25,Healthcare,1071,Cash,MedPlus,Expense
+T0331,2026-04-25,Healthcare,4109,Card,Local Pharmacy,Expense
+T0048,2026-04-26,Healthcare,4091,Cash,Apollo,Expense
+T0074,2026-04-26,Education,976,Card,Coursera,Expense
+T0249,2026-04-26,Education,3394,Cash,Udemy,Expense
+T0366,2026-04-27,Transport,2047,UPI,Ola,Expense
+T0387,2026-04-28,Transport,1677,UPI,APSRTC,Expense
+T0116,2026-04-28,Bills,4275,UPI,Electricity Board,Expense
+T0334,2026-04-29,Transport,101,UPI,Ola,Expense
+T0054,2026-04-29,Shopping,4665,Card,Myntra,Expense
+T0383,2026-04-29,Entertainment,4868,UPI,BookMyShow,Expense
+T0495,2026-04-30,Transport,2639,Bank,Ola,Expense
+T0472,2026-04-30,Bills,3047,Card,Airtel,Expense
+T0377,2026-04-30,Income,31675,UPI,Freelance,Income
+T0290,2026-04-30,Healthcare,121,Cash,Apollo,Expense
+T0445,2026-05-02,Healthcare,2316,Cash,Apollo,Expense
+T0268,2026-05-03,Transport,1696,Card,Uber,Expense
+T0256,2026-05-03,Bills,3910,Cash,Airtel,Expense
+T0299,2026-05-04,Shopping,4765,Card,Myntra,Expense
+T0075,2026-05-04,Education,4565,Card,Udemy,Expense
+T0089,2026-05-04,Entertainment,3846,UPI,BookMyShow,Expense
+T0422,2026-05-04,Food,1482,Bank,Swiggy,Expense
+T0254,2026-05-06,Bills,1231,Card,Airtel,Expense
+T0453,2026-05-06,Bills,2808,Bank,Electricity Board,Expense
+T0112,2026-05-06,Shopping,4848,Card,Amazon,Expense
+T0305,2026-05-06,Healthcare,3444,Bank,Local Pharmacy,Expense
+T0321,2026-05-07,Transport,614,UPI,APSRTC,Expense
+T0077,2026-05-07,Transport,2938,UPI,Uber,Expense
+T0101,2026-05-08,Entertainment,2882,Bank,BookMyShow,Expense
+T0053,2026-05-08,Education,4596,UPI,Book Store,Expense
+T0460,2026-05-08,Income,19496,UPI,Scholarship,Income
+T0037,2026-05-09,Income,48623,Cash,Company Salary,Income
+T0351,2026-05-09,Education,1464,Cash,Coursera,Expense
+T0091,2026-05-10,Entertainment,3473,UPI,Spotify,Expense
+T0036,2026-05-10,Income,38673,Bank,Company Salary,Income
+T0336,2026-05-10,Education,3255,Cash,Udemy,Expense
+T0220,2026-05-10,Food,3694,Cash,Local Restaurant,Expense
+T0344,2026-05-10,Entertainment,2481,UPI,BookMyShow,Expense
+T0065,2026-05-10,Education,2637,Card,Book Store,Expense
+T0496,2026-05-11,Bills,3752,Cash,Airtel,Expense
+T0163,2026-05-11,Education,4954,Cash,Udemy,Expense
+T0025,2026-05-12,Food,4291,Card,Swiggy,Expense
+T0320,2026-05-12,Education,307,Card,Book Store,Expense
+T0178,2026-05-12,Healthcare,2721,UPI,MedPlus,Expense
+T0359,2026-05-12,Entertainment,3273,Card,BookMyShow,Expense
+T0139,2026-05-12,Food,4992,Card,Swiggy,Expense
+T0028,2026-05-14,Bills,3160,Bank,Airtel,Expense
+T0343,2026-05-14,Entertainment,1842,Bank,Spotify,Expense
+T0170,2026-05-14,Shopping,3844,Card,Myntra,Expense
+T0230,2026-05-14,Income,25646,Cash,Company Salary,Income
+T0317,2026-05-14,Shopping,734,UPI,Amazon,Expense
+T0247,2026-05-15,Education,3257,Card,Coursera,Expense
+T0327,2026-05-15,Bills,452,Bank,Airtel,Expense
+T0018,2026-05-16,Income,49504,Cash,Scholarship,Income
+T0017,2026-05-16,Income,12027,Bank,Company Salary,Income
+T0187,2026-05-16,Bills,3328,UPI,Jio,Expense
+T0194,2026-05-17,Food,3549,Card,Local Restaurant,Expense
+T0378,2026-05-17,Shopping,1400,Card,Amazon,Expense
+T0231,2026-05-18,Entertainment,554,UPI,Netflix,Expense
+T0282,2026-05-18,Income,22713,Bank,Scholarship,Income
+T0468,2026-05-18,Education,1143,Bank,Udemy,Expense
+T0086,2026-05-18,Bills,3351,Card,Airtel,Expense
+T0157,2026-05-18,Entertainment,1703,Cash,Netflix,Expense
+T0490,2026-05-18,Education,731,Bank,Coursera,Expense
+T0169,2026-05-19,Healthcare,2017,Cash,Apollo,Expense
+T0206,2026-05-21,Education,1859,Card,Udemy,Expense
+T0099,2026-05-21,Healthcare,1465,Cash,Apollo,Expense
+T0253,2026-05-21,Entertainment,1020,Card,Netflix,Expense
+T0186,2026-05-21,Food,2953,Cash,Zomato,Expense
+T0104,2026-05-22,Bills,3082,Cash,Electricity Board,Expense
+T0402,2026-05-22,Healthcare,2656,Bank,MedPlus,Expense
+T0180,2026-05-23,Shopping,4770,UPI,Amazon,Expense
+T0362,2026-05-23,Food,4906,UPI,Zomato,Expense
+T0494,2026-05-23,Transport,1271,Bank,APSRTC,Expense
+T0409,2026-05-23,Education,172,UPI,Coursera,Expense
+T0480,2026-05-24,Shopping,4797,UPI,Myntra,Expense
+T0208,2026-05-24,Bills,385,Bank,Electricity Board,Expense
+T0040,2026-05-24,Transport,2030,UPI,Ola,Expense
+T0216,2026-05-24,Healthcare,2638,Bank,MedPlus,Expense
+T0143,2026-05-24,Education,3545,Bank,Book Store,Expense
+T0478,2026-05-25,Healthcare,4356,Card,Apollo,Expense
+T0129,2026-05-25,Transport,4278,UPI,Ola,Expense
+T0106,2026-05-25,Food,1053,UPI,Zomato,Expense
+T0109,2026-05-25,Bills,1465,Cash,Electricity Board,Expense
+T0117,2026-05-26,Bills,3612,Cash,Jio,Expense
+T0145,2026-05-27,Transport,3222,UPI,Uber,Expense
+T0355,2026-05-27,Shopping,3172,Cash,Amazon,Expense
+T0100,2026-05-27,Income,17400,Bank,Company Salary,Income
+T0439,2026-05-28,Income,28052,UPI,Company Salary,Income
+T0426,2026-05-29,Income,34282,Card,Freelance,Income
+T0400,2026-05-29,Food,385,Bank,Swiggy,Expense
+T0236,2026-05-30,Transport,2811,UPI,APSRTC,Expense
+T0161,2026-05-30,Food,1560,UPI,Swiggy,Expense
+T0218,2026-05-31,Income,26032,UPI,Scholarship,Income
+T0457,2026-05-31,Education,4182,Bank,Book Store,Expense
+T0103,2026-05-31,Shopping,3736,Bank,Amazon,Expense
+T0417,2026-05-31,Income,47947,Cash,Freelance,Income
+T0202,2026-06-01,Shopping,1305,UPI,Myntra,Expense
+T0164,2026-06-01,Income,20787,Cash,Company Salary,Income
+T0474,2026-06-01,Healthcare,4601,UPI,Local Pharmacy,Expense
+T0329,2026-06-01,Entertainment,1055,Card,BookMyShow,Expense
+T0488,2026-06-01,Food,1719,UPI,Local Restaurant,Expense
+T0449,2026-06-02,Transport,4140,Bank,APSRTC,Expense
+T0272,2026-06-02,Bills,1318,Card,Electricity Board,Expense
+T0264,2026-06-02,Shopping,1968,Cash,Flipkart,Expense
+T0067,2026-06-02,Education,1941,Bank,Coursera,Expense
+T0226,2026-06-03,Shopping,2151,Card,Flipkart,Expense
+T0081,2026-06-03,Bills,3247,Bank,Jio,Expense
+T0199,2026-06-03,Entertainment,4312,UPI,Netflix,Expense
+T0184,2026-06-04,Food,3168,Cash,Swiggy,Expense
+T0183,2026-06-04,Education,2135,Bank,Book Store,Expense
+T0188,2026-06-04,Entertainment,4325,Cash,Netflix,Expense
+T0372,2026-06-06,Bills,3710,Cash,Airtel,Expense
+T0122,2026-06-06,Shopping,2608,UPI,Flipkart,Expense
+T0408,2026-06-07,Shopping,3387,Card,Flipkart,Expense
+T0255,2026-06-07,Income,10545,Cash,Freelance,Income
+T0033,2026-06-09,Transport,3545,Bank,APSRTC,Expense
+T0046,2026-06-09,Healthcare,3208,Cash,Apollo,Expense
+T0088,2026-06-09,Transport,995,Cash,Uber,Expense
+T0416,2026-06-09,Entertainment,4585,UPI,Spotify,Expense
+T0269,2026-06-09,Transport,102,Cash,Ola,Expense
+T0313,2026-06-09,Food,1035,Card,Zomato,Expense
+T0038,2026-06-09,Bills,1833,Cash,Airtel,Expense
+T0498,2026-06-10,Food,524,Card,Swiggy,Expense
+T0401,2026-06-10,Transport,4995,UPI,APSRTC,Expense
+T0132,2026-06-11,Education,349,Card,Coursera,Expense
+T0093,2026-06-11,Transport,1725,Cash,Ola,Expense
+T0173,2026-06-12,Shopping,2138,Card,Myntra,Expense
+T0384,2026-06-12,Income,26014,Bank,Company Salary,Income
+T0410,2026-06-12,Income,30609,Card,Scholarship,Income
+T0011,2026-06-13,Education,3252,Card,Book Store,Expense
+T0390,2026-06-13,Entertainment,4548,Cash,Netflix,Expense
+T0446,2026-06-13,Income,44964,Bank,Freelance,Income
+T0095,2026-06-13,Income,33548,Card,Company Salary,Income
+T0177,2026-06-14,Healthcare,4920,UPI,Local Pharmacy,Expense
+T0221,2026-06-15,Entertainment,904,Bank,Netflix,Expense
+T0228,2026-06-15,Bills,140,Card,Airtel,Expense
+T0113,2026-06-16,Bills,1484,UPI,Jio,Expense
+T0043,2026-06-17,Education,3076,Bank,Udemy,Expense
+T0413,2026-06-18,Entertainment,2630,Card,Spotify,Expense
+T0500,2026-06-18,Bills,2190,Cash,Airtel,Expense
+T0379,2026-06-19,Transport,1760,Bank,Ola,Expense
+T0072,2026-06-19,Transport,1815,Card,Ola,Expense
+T0107,2026-06-19,Healthcare,1291,UPI,Apollo,Expense
+T0026,2026-06-20,Education,1778,UPI,Udemy,Expense
+T0394,2026-06-21,Healthcare,2874,Card,MedPlus,Expense
+T0171,2026-06-21,Bills,1773,Card,Jio,Expense
+T0058,2026-06-21,Shopping,116,Bank,Amazon,Expense
+T0349,2026-06-21,Shopping,1018,Card,Flipkart,Expense
+T0068,2026-06-22,Transport,4231,Bank,APSRTC,Expense
+T0130,2026-06-22,Healthcare,4246,UPI,Apollo,Expense
+T0487,2026-06-23,Income,23493,Bank,Company Salary,Income
+T0294,2026-06-23,Transport,3709,Card,APSRTC,Expense
+T0064,2026-06-24,Income,17455,Card,Freelance,Income
+T0066,2026-06-25,Food,4441,Cash,Swiggy,Expense
+T0248,2026-06-25,Education,3030,Bank,Udemy,Expense
+T0217,2026-06-25,Healthcare,922,Card,Apollo,Expense
+T0267,2026-06-26,Bills,826,UPI,Airtel,Expense
+T0259,2026-06-26,Education,2724,Cash,Udemy,Expense
+T0174,2026-06-27,Bills,4127,Card,Airtel,Expense
+T0423,2026-06-27,Entertainment,3402,Cash,BookMyShow,Expense
+T0024,2026-06-28,Transport,1584,Cash,Ola,Expense
+T0182,2026-06-28,Income,21302,Card,Scholarship,Income
+T0346,2026-06-28,Bills,1108,Card,Electricity Board,Expense
+T0431,2026-06-29,Entertainment,4939,UPI,BookMyShow,Expense
+T0440,2026-06-29,Education,1774,Cash,Coursera,Expense
+T0150,2026-06-29,Income,24178,Cash,Company Salary,Income
+T0447,2026-06-30,Transport,880,Bank,Ola,Expense
+T0466,2026-06-30,Healthcare,3589,UPI,MedPlus,Expense
+T0197,2026-07-01,Food,1954,Cash,Swiggy,Expense
+T0271,2026-07-03,Transport,1740,Cash,APSRTC,Expense
+T0338,2026-07-03,Bills,4655,Bank,Jio,Expense
+T0263,2026-07-03,Entertainment,906,Cash,BookMyShow,Expense
+T0277,2026-07-05,Healthcare,2262,Cash,Apollo,Expense
+T0441,2026-07-05,Shopping,3662,UPI,Myntra,Expense
+T0034,2026-07-05,Entertainment,1953,Bank,Netflix,Expense
+T0152,2026-07-06,Transport,4721,Bank,Uber,Expense
+T0434,2026-07-07,Transport,4195,Bank,Ola,Expense
+T0470,2026-07-07,Income,48659,UPI,Freelance,Income
+T0306,2026-07-07,Food,1116,Cash,Zomato,Expense
+T0429,2026-07-07,Entertainment,3142,Cash,Netflix,Expense
+T0388,2026-07-07,Food,3451,Card,Local Restaurant,Expense
+T0328,2026-07-08,Bills,2077,Bank,Jio,Expense
+T0458,2026-07-08,Healthcare,2568,UPI,Local Pharmacy,Expense
+T0083,2026-07-09,Income,40445,Bank,Company Salary,Income
+T0006,2026-07-09,Entertainment,289,Cash,Spotify,Expense
+T0030,2026-07-09,Entertainment,3402,UPI,Netflix,Expense
+T0260,2026-07-09,Healthcare,245,UPI,MedPlus,Expense
+T0137,2026-07-10,Healthcare,2582,Card,Local Pharmacy,Expense
+T0114,2026-07-10,Entertainment,604,Bank,BookMyShow,Expense
+T0280,2026-07-10,Bills,4551,Cash,Airtel,Expense
+T0061,2026-07-10,Entertainment,1239,UPI,Netflix,Expense
+T0375,2026-07-10,Transport,3754,Bank,APSRTC,Expense
+T0080,2026-07-11,Food,4170,Cash,Swiggy,Expense
+T0303,2026-07-11,Entertainment,4544,Bank,Spotify,Expense
+T0133,2026-07-12,Shopping,4463,Card,Flipkart,Expense
+T0181,2026-07-13,Food,4698,Card,Local Restaurant,Expense
+T0209,2026-07-13,Food,3157,Card,Zomato,Expense
+T0141,2026-07-13,Income,24388,UPI,Freelance,Income
+T0238,2026-07-13,Shopping,253,UPI,Flipkart,Expense
+T0042,2026-07-14,Shopping,1469,Cash,Myntra,Expense
+T0414,2026-07-15,Bills,3064,UPI,Airtel,Expense
+T0288,2026-07-15,Healthcare,377,Bank,Apollo,Expense
+T0391,2026-07-15,Food,2572,UPI,Local Restaurant,Expense
+T0123,2026-07-16,Bills,355,Cash,Airtel,Expense
+T0479,2026-07-17,Education,498,Cash,Book Store,Expense
+T0010,2026-07-18,Income,33483,Bank,Scholarship,Income
+T0204,2026-07-18,Entertainment,3220,UPI,BookMyShow,Expense
+T0361,2026-07-18,Food,921,UPI,Zomato,Expense
+T0198,2026-07-20,Education,3602,UPI,Udemy,Expense
+T0155,2026-07-21,Education,2175,Cash,Udemy,Expense
+T0326,2026-07-21,Shopping,3071,Cash,Myntra,Expense
+T0013,2026-07-21,Bills,261,Card,Jio,Expense
+T0353,2026-07-21,Education,2574,Card,Book Store,Expense
+T0374,2026-07-22,Transport,4545,Cash,Uber,Expense
+T0454,2026-07-22,Healthcare,4858,Bank,Local Pharmacy,Expense
+T0004,2026-07-23,Transport,1284,Card,Uber,Expense
+T0342,2026-07-23,Food,2834,UPI,Local Restaurant,Expense
+T0291,2026-07-23,Healthcare,384,Bank,Local Pharmacy,Expense
+T0314,2026-07-24,Transport,2948,Card,Uber,Expense
+T0031,2026-07-24,Shopping,2775,UPI,Flipkart,Expense
+T0082,2026-07-25,Healthcare,3456,Bank,Apollo,Expense
+T0014,2026-07-25,Education,4651,Cash,Book Store,Expense
+T0261,2026-07-26,Income,34557,UPI,Company Salary,Income
+T0456,2026-07-26,Transport,4408,Bank,Uber,Expense
+T0244,2026-07-27,Food,2521,Card,Local Restaurant,Expense
+T0127,2026-07-28,Bills,4713,UPI,Jio,Expense
+T0224,2026-07-28,Food,3286,Card,Zomato,Expense
+T0405,2026-07-29,Education,3367,Cash,Coursera,Expense
+T0467,2026-07-30,Shopping,3995,UPI,Myntra,Expense
+T0399,2026-07-31,Shopping,1640,Bank,Flipkart,Expense
